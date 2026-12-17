@@ -17,7 +17,7 @@ I'm an AI engineering Master's student at **TH Deggendorf** who likes building L
 - **Building:** MCP servers and tool-calling agents that connect language models to real backends, with typed schemas, validation and a human in the loop for sensitive actions.
 - **Contributing to:** [PhysicsMind](https://app.viditra.co), a live AI teaching platform where a multi-agent pipeline produces schema-validated lessons.
 - **Exploring:** retrieval (RAG, embeddings, vector databases) and how to evaluate LLM output honestly.
-- **Studying:** M.Sc. AI for Smart Sensors &amp; Actuators. My case study looks at cross-age human activity recognition from wearable sensors.
+- **Studying:** M.Sc. AI for Smart Sensors &amp; Actuators. As Data Lead on my team's [case study](https://github.com/zedyjy/ML-DL-Case-Study), I work on cross-age human activity recognition from wearable sensors.
 - **Background:** B.Tech. in Mechanical Engineering. Off-screen I play table tennis (national-level interschool player).
 
 <br/>
@@ -29,11 +29,14 @@ I'm an AI engineering Master's student at **TH Deggendorf** who likes building L
   <a href="https://app.viditra.co"><img src="assets/card-physicsmind.svg" width="49%" alt="PhysicsMind"/></a>
 </p>
 <p align="center">
+  <a href="https://github.com/zedyjy/ML-DL-Case-Study"><img src="assets/card-har.svg" width="49%" alt="HAR Case Study (team project)"/></a>
   <a href="https://github.com/karthikyerragadda/rag-chatbot"><img src="assets/card-rag.svg" width="49%" alt="RAG Document Chatbot"/></a>
-  <a href="https://github.com/karthikyerragadda/llm-eval-harness"><img src="assets/card-eval.svg" width="49%" alt="LLM Evaluation Harness"/></a>
 </p>
 <p align="center">
+  <a href="https://github.com/karthikyerragadda/llm-eval-harness"><img src="assets/card-eval.svg" width="49%" alt="LLM Evaluation Harness"/></a>
   <a href="https://karthikyerragadda.github.io/llm-study-guides/"><img src="assets/card-guides.svg" width="49%" alt="LLM Study Guides"/></a>
+</p>
+<p align="center">
   <a href="https://github.com/karthikyerragadda/legal-prompt-library"><img src="assets/card-prompts.svg" width="49%" alt="Legal Prompt Library"/></a>
 </p>
 
