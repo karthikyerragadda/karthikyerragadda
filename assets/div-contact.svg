@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="60" viewBox="0 0 1200 60">
+<line x1="0" y1="30" x2="1200" y2="30" stroke="#DCCBB2" stroke-width="1.5"/>
+<rect x="464" y="10" width="272" height="40" rx="20" fill="#F5EFE6" stroke="#DCCBB2" stroke-width="1.5"/>
+<text x="600" y="37" text-anchor="middle" font-family="Georgia, 'Iowan Old Style', 'Times New Roman', serif" font-size="20" letter-spacing="2" fill="#3E3226">GET IN TOUCH</text>
+</svg>
